@@ -102,6 +102,12 @@
       "zh": "世界空间 3D UI 系统，prefab 工作流，设计器手感对齐 UMG。UE 5.8。",
       "en": "A world-space 3D UI system with a prefab workflow and a designer built to feel like UMG's. UE 5.8."
     },
+    {
+      "repo": "DreamDynamicWorld",
+      "cat": "play",
+      "zh": "天空与天气：世界时钟、云和夜空、物理大气、随时间与地点变化的天气，表面会被淋湿、积雪、结冰，还有绕墙流动的风。UE 5.8。",
+      "en": "Sky and weather: a world clock, clouds and a night sky, a physical atmosphere, weather that changes with time and place, surfaces that get wet, snowy or frozen, and wind that flows round walls. UE 5.8."
+    },
 
     {
       "repo": "DreamMusicPlayer",
