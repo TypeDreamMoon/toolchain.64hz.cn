@@ -253,6 +253,7 @@ const CHANNEL_VARS: Record<string, string> = {
             <h4>{{ t('start.cols.docs') }}</h4>
             <a href="https://shader.toolchain.64hz.cn">{{ t('start.links.reference') }}</a>
             <a href="https://fx.toolchain.64hz.cn">{{ t('start.links.fxDocs') }}</a>
+            <a href="https://world.toolchain.64hz.cn">{{ t('start.links.worldDocs') }}</a>
             <a href="https://github.com/TypeDreamMoon/DreamShader/tree/main/Docs/examples" target="_blank" rel="noopener">{{ t('start.links.examples') }}</a>
           </div>
           <div class="ends__row">

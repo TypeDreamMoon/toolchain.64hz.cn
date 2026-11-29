@@ -101,6 +101,7 @@
       "registry": "包索引",
       "reference": "语言参考",
       "fxDocs": "DreamFX 文档",
+      "worldDocs": "DreamDynamicWorld 文档",
       "examples": "示例库",
       "studio": "64Hz Games Studio"
     },

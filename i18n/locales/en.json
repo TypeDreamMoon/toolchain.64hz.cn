@@ -101,6 +101,7 @@
       "registry": "Package index",
       "reference": "Language reference",
       "fxDocs": "DreamFX docs",
+      "worldDocs": "DreamDynamicWorld docs",
       "examples": "Examples",
       "studio": "64Hz Games Studio"
     },
