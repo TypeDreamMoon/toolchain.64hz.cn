@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30T01:41:44.218Z",
+  "generatedAt": "2026-12-01T09:08:37.210Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 324
+    "stars": 326
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 146,
-      "forks": 28,
+      "stars": 147,
+      "forks": 29,
       "topics": [
         "dream-shader-lang",
         "dsl",
@@ -193,7 +193,7 @@
       "repo": "DreamFX",
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
-      "stars": 45,
+      "stars": 46,
       "forks": 9,
       "topics": [
         "code-generation",
@@ -657,7 +657,7 @@
       "forks": 0,
       "topics": [],
       "license": null,
-      "pushedAt": "2026-11-29T06:48:57Z",
+      "pushedAt": "2026-12-01T08:29:42Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [],
