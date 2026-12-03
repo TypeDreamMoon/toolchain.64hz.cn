@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T15:51:37.342Z",
+  "generatedAt": "2026-12-03T20:21:15.448Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 331
+    "stars": 333
   },
   "repos": {
     "DreamShader": {
@@ -25,10 +25,29 @@
         "unrealengine"
       ],
       "license": "MIT",
-      "pushedAt": "2026-11-29T14:38:18Z",
+      "pushedAt": "2026-12-03T15:07:49Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [
+        {
+          "tag": "v2.3.0",
+          "name": "DreamShader 2.3.0",
+          "publishedAt": "2026-12-03T14:48:45Z",
+          "url": "https://github.com/TypeDreamMoon/DreamShader/releases/tag/v2.3.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DreamShader-2.3.0.zip",
+              "url": "https://github.com/TypeDreamMoon/DreamShader/releases/download/v2.3.0/DreamShader-2.3.0.zip",
+              "size": 5624392
+            },
+            {
+              "name": "dreamshaderlang-language-support-2.3.0.vsix",
+              "url": "https://github.com/TypeDreamMoon/DreamShader/releases/download/v2.3.0/dreamshaderlang-language-support-2.3.0.vsix",
+              "size": 774408
+            }
+          ]
+        },
         {
           "tag": "v2.2.0",
           "name": "DreamShader 2.2.0",
@@ -161,39 +180,20 @@
               "size": 1047237
             }
           ]
-        },
-        {
-          "tag": "v1.9.1",
-          "name": "DreamShader 1.9.1",
-          "publishedAt": "2026-09-08T09:28:42Z",
-          "url": "https://github.com/TypeDreamMoon/DreamShader/releases/tag/v1.9.1",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "DreamShader-1.9.1.zip",
-              "url": "https://github.com/TypeDreamMoon/DreamShader/releases/download/v1.9.1/DreamShader-1.9.1.zip",
-              "size": 1503589
-            },
-            {
-              "name": "dreamshaderlang-language-support-1.9.0.vsix",
-              "url": "https://github.com/TypeDreamMoon/DreamShader/releases/download/v1.9.1/dreamshaderlang-language-support-1.9.0.vsix",
-              "size": 1019205
-            }
-          ]
         }
       ],
       "release": {
-        "tag": "v2.2.0",
-        "name": "DreamShader 2.2.0",
-        "publishedAt": "2026-10-15T03:13:31Z",
-        "url": "https://github.com/TypeDreamMoon/DreamShader/releases/tag/v2.2.0"
+        "tag": "v2.3.0",
+        "name": "DreamShader 2.3.0",
+        "publishedAt": "2026-12-03T14:48:45Z",
+        "url": "https://github.com/TypeDreamMoon/DreamShader/releases/tag/v2.3.0"
       }
     },
     "DreamFX": {
       "repo": "DreamFX",
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
-      "stars": 50,
+      "stars": 51,
       "forks": 10,
       "topics": [
         "code-generation",
@@ -620,7 +620,7 @@
       "repo": "DreamGUI",
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
-      "stars": 86,
+      "stars": 87,
       "forks": 14,
       "topics": [
         "3d-ui",
