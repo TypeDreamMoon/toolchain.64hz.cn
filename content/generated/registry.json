@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T20:21:15.448Z",
+  "generatedAt": "2026-12-05T02:08:55.175Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 333
+    "stars": 336
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 148,
+      "stars": 149,
       "forks": 29,
       "topics": [
         "dream-shader-lang",
@@ -620,7 +620,7 @@
       "repo": "DreamGUI",
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
-      "stars": 87,
+      "stars": 88,
       "forks": 14,
       "topics": [
         "3d-ui",
@@ -667,7 +667,7 @@
       "repo": "DreamMusicPlayer",
       "url": "https://github.com/TypeDreamMoon/DreamMusicPlayer",
       "description": "Unreal Engine 5.x Music Player Plugins",
-      "stars": 11,
+      "stars": 12,
       "forks": 3,
       "topics": [
         "musicplayer",
