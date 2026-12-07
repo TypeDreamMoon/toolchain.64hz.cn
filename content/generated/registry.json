@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:20:04.440Z",
+  "generatedAt": "2026-12-07T01:34:16.999Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
@@ -194,7 +194,7 @@
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
       "stars": 51,
-      "forks": 10,
+      "forks": 11,
       "topics": [
         "code-generation",
         "decompiler",
