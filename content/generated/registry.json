@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T04:24:50.161Z",
+  "generatedAt": "2026-12-10T08:38:52.656Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 340
+    "stars": 345
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 149,
+      "stars": 151,
       "forks": 29,
       "topics": [
         "dream-shader-lang",
@@ -193,7 +193,7 @@
       "repo": "DreamFX",
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
-      "stars": 51,
+      "stars": 52,
       "forks": 12,
       "topics": [
         "code-generation",
@@ -620,7 +620,7 @@
       "repo": "DreamGUI",
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
-      "stars": 91,
+      "stars": 93,
       "forks": 14,
       "topics": [
         "3d-ui",
@@ -657,7 +657,7 @@
       "forks": 0,
       "topics": [],
       "license": null,
-      "pushedAt": "2026-12-09T03:01:58Z",
+      "pushedAt": "2026-12-09T11:15:30Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [],
