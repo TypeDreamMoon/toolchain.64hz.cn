@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T08:38:52.656Z",
+  "generatedAt": "2026-12-11T09:54:28.890Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 345
+    "stars": 347
   },
   "repos": {
     "DreamShader": {
@@ -193,7 +193,7 @@
       "repo": "DreamFX",
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
-      "stars": 52,
+      "stars": 53,
       "forks": 12,
       "topics": [
         "code-generation",
@@ -620,7 +620,7 @@
       "repo": "DreamGUI",
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
-      "stars": 93,
+      "stars": 94,
       "forks": 14,
       "topics": [
         "3d-ui",
