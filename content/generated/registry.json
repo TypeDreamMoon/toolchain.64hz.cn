@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T09:54:28.890Z",
+  "generatedAt": "2026-12-12T10:20:56.760Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 347
+    "stars": 349
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 151,
+      "stars": 152,
       "forks": 29,
       "topics": [
         "dream-shader-lang",
@@ -25,7 +25,7 @@
         "unrealengine"
       ],
       "license": "MIT",
-      "pushedAt": "2026-12-08T10:27:02Z",
+      "pushedAt": "2026-12-12T07:40:14Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [
@@ -193,7 +193,7 @@
       "repo": "DreamFX",
       "url": "https://github.com/TypeDreamMoon/DreamFX",
       "description": "Author Unreal Engine Niagara VFX as text: .dfs/.dfe/.dfm sources compile to standard Niagara assets, and any NiagaraSystem decompiles back to source. Byte-idempotent round-trips, four-layer verification, runs on stock UE 5.8.",
-      "stars": 53,
+      "stars": 54,
       "forks": 12,
       "topics": [
         "code-generation",
@@ -621,7 +621,7 @@
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
       "stars": 94,
-      "forks": 14,
+      "forks": 15,
       "topics": [
         "3d-ui",
         "blueprints",
@@ -643,7 +643,7 @@
         "world-space-ui"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-11-29T14:43:41Z",
+      "pushedAt": "2026-12-12T07:56:08Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [],
@@ -657,7 +657,7 @@
       "forks": 0,
       "topics": [],
       "license": null,
-      "pushedAt": "2026-12-09T11:15:30Z",
+      "pushedAt": "2026-12-12T09:52:45Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [],
