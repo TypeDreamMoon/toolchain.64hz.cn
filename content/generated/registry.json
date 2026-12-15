@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T08:48:44.905Z",
+  "generatedAt": "2026-12-15T14:51:47.002Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 350
+    "stars": 351
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 152,
+      "stars": 153,
       "forks": 30,
       "topics": [
         "dream-shader-lang",
@@ -621,7 +621,7 @@
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
       "stars": 95,
-      "forks": 16,
+      "forks": 17,
       "topics": [
         "3d-ui",
         "blueprints",
@@ -657,7 +657,7 @@
       "forks": 0,
       "topics": [],
       "license": null,
-      "pushedAt": "2026-12-12T09:52:45Z",
+      "pushedAt": "2026-12-14T11:36:54Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [],
