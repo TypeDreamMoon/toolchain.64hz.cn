@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T22:56:36.821Z",
+  "generatedAt": "2026-12-22T01:55:34.658Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 353
+    "stars": 354
   },
   "repos": {
     "DreamShader": {
@@ -25,7 +25,7 @@
         "unrealengine"
       ],
       "license": "MIT",
-      "pushedAt": "2026-12-12T07:40:14Z",
+      "pushedAt": "2026-12-21T17:18:07Z",
       "archived": false,
       "defaultBranch": "main",
       "releases": [
@@ -620,7 +620,7 @@
       "repo": "DreamGUI",
       "url": "https://github.com/TypeDreamMoon/DreamGUI",
       "description": "A 3D UI system for Unreal Engine 5.8: world-space and screen-space widgets, widget Blueprints with a UMG-style designer, a native control library, .dui text authoring and tween animation. A fork of LGUI.",
-      "stars": 97,
+      "stars": 98,
       "forks": 17,
       "topics": [
         "3d-ui",
@@ -654,7 +654,7 @@
       "url": "https://github.com/TypeDreamMoon/DreamDynamicWorld",
       "description": null,
       "stars": 2,
-      "forks": 0,
+      "forks": 1,
       "topics": [],
       "license": null,
       "pushedAt": "2026-12-20T13:21:49Z",
