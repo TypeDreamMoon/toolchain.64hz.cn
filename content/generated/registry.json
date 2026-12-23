@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T01:55:34.658Z",
+  "generatedAt": "2026-12-23T00:02:00.668Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
-    "stars": 354
+    "stars": 353
   },
   "repos": {
     "DreamShader": {
       "repo": "DreamShader",
       "url": "https://github.com/TypeDreamMoon/DreamShader",
       "description": "Unreal Engine Material DSL. Use Dream Shader Lang Write Unreal Material. Simple · Fast · Full syntax · HLSL GLSL Lang Support",
-      "stars": 153,
-      "forks": 30,
+      "stars": 152,
+      "forks": 31,
       "topics": [
         "dream-shader-lang",
         "dsl",
@@ -1025,7 +1025,7 @@
       "url": "https://github.com/TypeDreamMoon/dream-mcp",
       "description": "MCP server for the DreamFX and DreamShader Unreal plugins. Routes builds to a running editor instead of a 12-24s cold commandlet, which also removes the silent double-write; answers Niagara module and material-expression signatures from disk in milliseconds; renders a material and hands the image back.",
       "stars": 2,
-      "forks": 0,
+      "forks": 1,
       "topics": [
         "ai-tools",
         "claude",
