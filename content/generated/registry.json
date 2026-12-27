@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:13:27.103Z",
+  "generatedAt": "2026-12-27T23:22:53.579Z",
   "owner": "TypeDreamMoon",
   "totals": {
     "repos": 26,
@@ -643,11 +643,25 @@
         "world-space-ui"
       ],
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-26T08:27:48Z",
+      "pushedAt": "2026-12-27T17:02:40Z",
       "archived": false,
       "defaultBranch": "main",
-      "releases": [],
-      "release": null
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "DreamGUI 1.1.0",
+          "publishedAt": "2026-12-27T17:04:37Z",
+          "url": "https://github.com/TypeDreamMoon/DreamGUI/releases/tag/v1.1.0",
+          "prerelease": false,
+          "assets": []
+        }
+      ],
+      "release": {
+        "tag": "v1.1.0",
+        "name": "DreamGUI 1.1.0",
+        "publishedAt": "2026-12-27T17:04:37Z",
+        "url": "https://github.com/TypeDreamMoon/DreamGUI/releases/tag/v1.1.0"
+      }
     },
     "DreamDynamicWorld": {
       "repo": "DreamDynamicWorld",
